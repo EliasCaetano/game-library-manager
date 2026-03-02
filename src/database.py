@@ -5,5 +5,5 @@ def connect():
         host="localhost",
         database="game_library",
         user="postgres",
-        password="Qwv0hc@"
+        password="your_password"
     )
